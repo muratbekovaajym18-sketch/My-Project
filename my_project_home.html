@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Project</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;min-height:100vh;color:#f6f7ff;background:radial-gradient(circle at 10% 0%,#30265d,transparent 40%),radial-gradient(circle at 90% 100%,#153c4d,transparent 40%),#0b1020}
+header{text-align:center;padding:75px 20px 35px}
+.tag{display:inline-block;border:1px solid #7772c9;border-radius:30px;padding:8px 14px;color:#c9c3ff;font-size:13px;margin-bottom:20px}
+h1{font-size:clamp(38px,7vw,64px);margin-bottom:14px;letter-spacing:-1.5px}
+header p{color:#b9c1d9;line-height:1.7}
+main{width:min(1080px,92%);margin:35px auto 70px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.card{border:1px solid #ffffff20;border-radius:23px;background:linear-gradient(145deg,#ffffff12,#ffffff05);padding:28px;min-height:300px;display:flex;flex-direction:column;transition:.25s;box-shadow:0 15px 40px #0002}
+.card:hover{transform:translateY(-6px);border-color:#aaa0ff88}
+.icon{width:62px;height:62px;border-radius:18px;background:#ffffff12;display:grid;place-items:center;font-size:32px;margin-bottom:22px}
+.num{font-size:12px;letter-spacing:2px;color:#a8a0ff;margin-bottom:10px;font-weight:bold}
+h2{font-size:23px;margin-bottom:12px}
+.card p{color:#b9c1d9;line-height:1.65;font-size:14px}
+a{color:inherit;text-decoration:none}
+.open{margin-top:auto;padding-top:23px}
+.open span{display:block;text-align:center;background:linear-gradient(100deg,#8575ff,#54d9cf);color:#0c1424;font-weight:bold;border-radius:12px;padding:14px}
+.card:nth-child(2) .open span{background:linear-gradient(100deg,#b3f77d,#4acb75)}
+.card:nth-child(3) .open span{background:linear-gradient(100deg,#ffbd86,#ff7eab)}
+footer{text-align:center;padding:25px;color:#8792b0;border-top:1px solid #ffffff14;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<div class="tag">✦ MY PORTFOLIO</div>
+<h1>My Project</h1>
+<p>Үш жобамның бірін таңдап, ашыңыз</p>
+</header>
+<main>
+<div class="grid">
+<a class="card" href="ai-world.html">
+<div class="icon">🤖</div><div class="num">PROJECT 01</div>
+<h2>AI WORLD PRO</h2><p>Жасанды интеллект әлемі. AI құралдарымен танысу және білімді тексеруге арналған сайт.</p>
+<div class="open"><span>1-жобаны ашу ↗</span></div></a>
+<a class="card" href="forest-game.html">
+<div class="icon">🌳</div><div class="num">PROJECT 02</div>
+<h2>AYIM — Forest Challenge</h2><p>Орман тақырыбындағы қызықты ойын. Ойынға кіріп, тапсырмаларды орында.</p>
+<div class="open"><span>2-жобаны ашу ↗</span></div></a>
+<a class="card" href="lexi-ai.html">
+<div class="icon">💜</div><div class="num">PROJECT 03</div>
+<h2>Lexi AI</h2><p>Ағылшын тілін үйренуге арналған платформа: чат, сөздік, деңгейлер және аударма.</p>
+<div class="open"><span>3-жобаны ашу ↗</span></div></a>
+</div>
+</main>
+<footer>© 2026 · My Project</footer>
+</body>
+</html>
